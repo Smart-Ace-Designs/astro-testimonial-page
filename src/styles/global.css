@@ -1,5 +1,9 @@
 @import "tailwindcss";
 
+@theme inline {
+  --font-sans: var(--font-sora);
+}
+
 @theme {
   --color-theme-yellow: #f5c044;
   --color-theme-green: #4ca154;
@@ -8,8 +12,6 @@
   --color-theme-light-gray: #d4d4d8;
   --color-theme-off-white: #fafaf9;
   --color-theme-white: #ffffff;
-
-  --font-sora: "Sora", sans-serif;
 
   --shadow-theme-card: 0px 30px 100px 0px rgba(17, 23, 41, 0.05);
 

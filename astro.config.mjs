@@ -21,8 +21,8 @@ export default defineConfig({
   },
   fonts: [
     {
-      provider: fontProviders.google(),
       name: "Sora",
+      provider: fontProviders.google(),
       cssVariable: "--font-sora",
       weights: [400, 600, 700],
       styles: ["normal"],
